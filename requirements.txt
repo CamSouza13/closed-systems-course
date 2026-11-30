@@ -1,0 +1,7 @@
+closedloop @ git+https://github.com/CamSouza13/closedloop
+enaflow @ git+https://github.com/CamSouza13/enaflow
+rasbudget @ git+https://github.com/CamSouza13/rasbudget
+matplotlib>=3.7
+pandas>=2.0
+jupyterlab>=4
+nbclient>=0.8
